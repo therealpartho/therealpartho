@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Onik Deb Nath Partha
 
-<!--
-**therealpartho/therealpartho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE graduate from BRAC University (2026) focused on AI/ML, with an interest in software development, SQA, and data-driven roles. Open to entry-level jobs and internships.
 
-Here are some ideas to get you started:
+Skills
+- Languages: Python, JavaScript, C, Assembly
+- AI/ML: NLP, Computer Vision, BiLSTM, BiGRU, Logistic Regression, Naive Bayes
+- Tools: Git, GitHub, Jupyter Notebook, Figma, Cisco Packet Tracer
+- Other: Software testing (SQA), data preprocessing, data entry
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured Projects
+
+AI / ML
+
+
+Software & Hardware
+
+
+ Looking For
+AI/ML Engineer (junior) · Software Developer · QA / Software Tester · Data roles
+
+Contact
+- onikdn4@gmail.com
+- https://www.linkedin.com/in/onik-deb-nath-partha-3251373a3/
+- Dhaka, Bangladesh
